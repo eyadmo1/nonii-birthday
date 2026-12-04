@@ -4,6 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>A Little World For Nonii ♡</title>
 
 <style>
@@ -15,8 +16,13 @@
 
 body {
   min-height: 100vh;
-  background: radial-gradient(circle at 50% 20%, #642638, #260d19 65%, #10060b);
-  color: #fff0f4;
+  background: radial-gradient(
+    circle at 50% 20%,
+    #641b2b,
+    #260b12 65%,
+    #100407
+  );
+  color: #fff0f0;
   font-family: Georgia, serif;
   display: flex;
   justify-content: center;
@@ -30,14 +36,16 @@ body {
   width: 100%;
   max-width: 480px;
   padding: 35px 22px;
-  border: 1px solid #a65b70;
+  border: 1px solid #a52a43;
   border-radius: 25px;
   background: rgba(255, 220, 230, 0.06);
   backdrop-filter: blur(12px);
-  box-shadow: 0 0 55px #e8799630;
+  box-shadow: 0 0 55px #e83d5b30;
   position: relative;
   z-index: 2;
 }
+
+/* INTRO */
 
 #intro {
   min-height: 420px;
@@ -49,17 +57,17 @@ body {
 }
 
 .small-text {
-  color: #e5b3c2;
+  color: #e9a0aa;
   letter-spacing: 4px;
   font-size: 11px;
   margin-bottom: 30px;
 }
 
 .intro-title {
-  color: #ffd0df;
+  color: #ff8b9b;
   font-size: clamp(38px, 10vw, 52px);
   margin-bottom: 18px;
-  text-shadow: 0 0 25px #ff9bb566;
+  text-shadow: 0 0 25px #ff526b66;
 }
 
 .intro-subtitle {
@@ -71,6 +79,7 @@ body {
 
 .heart-icon {
   font-size: 55px;
+  color: #ff526b;
   margin-bottom: 25px;
   animation: heartbeat 1.8s infinite;
 }
@@ -79,30 +88,34 @@ body {
   50% { transform: scale(1.2); }
 }
 
+/* BUTTONS */
+
 .main-button {
-  background: linear-gradient(135deg, #ffb2c7, #a83d5d);
-  border: 1px solid #ffd1df;
+  background: linear-gradient(135deg, #e84b62, #9f1733);
+  border: 1px solid #ffb3bc;
   border-radius: 35px;
   padding: 16px 28px;
   color: white;
   font-size: 13px;
   letter-spacing: 2px;
   cursor: pointer;
-  box-shadow: 0 0 25px #ff8ca855;
+  box-shadow: 0 0 25px #ff435855;
   transition: .4s;
 }
 
 .main-button:hover {
   transform: scale(1.07);
-  box-shadow: 0 0 35px #ff8ca899;
+  box-shadow: 0 0 35px #ff435899;
 }
 
 .signature {
   margin-top: 35px;
-  color: #c994a5;
+  color: #d99aa4;
   font-size: 13px;
   letter-spacing: 2px;
 }
+
+/* LETTER */
 
 #letter {
   display: none;
@@ -111,32 +124,65 @@ body {
 }
 
 h1 {
-  color: #ffb6ca;
+  color: #ff8b9b;
   font-size: 35px;
   margin-bottom: 15px;
 }
 
 .message {
   line-height: 1.9;
-  color: #ffe2ea;
+  color: #ffe0e2;
   font-size: 16px;
   margin: 20px 0;
 }
 
 .message strong {
-  color: #ffb6ca;
+  color: #ff8b9b;
 }
+
+/* NONII IMAGE */
+
+.photo-wrap {
+  width: 100%;
+  max-width: 320px;
+  margin: 0 auto 25px;
+  animation: photoBounce 3s ease-in-out infinite;
+}
+
+.photo-wrap img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 8px 18px #ff526b66);
+}
+
+@keyframes photoBounce {
+  0%, 100% {
+    transform: translateY(0) rotate(-1deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(1deg);
+  }
+}
+
+/* RELATIONSHIP COUNTER */
 
 .counter {
   margin-top: 30px;
   padding: 20px 10px;
   border-radius: 18px;
   background: #ffffff12;
+  border: 1px solid #a52a4330;
 }
 
 .counter h2 {
-  color: #ffb6ca;
+  color: #ff8b9b;
   margin-bottom: 15px;
+}
+
+.counter p {
+  color: #f0cbd6;
 }
 
 .time {
@@ -154,75 +200,46 @@ h1 {
 .time strong {
   display: block;
   font-size: 25px;
-  color: #ffb6ca;
+  color: #ff8b9b;
 }
 
 .time span {
   font-size: 11px;
-  color: #eac3cf;
+  color: #e9adb5;
 }
 
-/* NONII PHOTO */
-
-.photo-wrap {
-  width: 220px;
-  height: 320px;
-  margin: 0 auto 15px;
-  position: relative;
-  animation: photoBounce 3s ease-in-out infinite;
-}
-
-.photo-wrap img {
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  filter: drop-shadow(0 8px 18px #ff85b866);
-  border-radius: 15px;
-}
-
-@keyframes photoBounce {
-  0%, 100% {
-    transform: translateY(0) rotate(-1deg);
-  }
-  50% {
-    transform: translateY(-10px) rotate(1deg);
-  }
-}
-
-.photo-caption {
-  color: #ffc2d5;
-  font-size: 13px;
-  margin-bottom: 18px;
-  font-style: italic;
-  animation: heartbeat 2s infinite;
-}
+/* FOOTER */
 
 .footer {
   margin-top: 30px;
-  color: #dca8b8;
+  color: #d99aa4;
   font-size: 13px;
 }
+
+/* MUSIC BUTTON */
 
 .music-control {
   position: fixed;
   z-index: 10;
   right: 15px;
   bottom: 15px;
-  background: linear-gradient(135deg, #ffb2c7, #a83d5d);
-  border: 1px solid #ffd1df;
+  background: linear-gradient(135deg, #e84b62, #9f1733);
+  border: 1px solid #ffb3bc;
   border-radius: 30px;
   padding: 12px 17px;
   color: white;
   font-size: 11px;
   letter-spacing: 1px;
   cursor: pointer;
-  box-shadow: 0 0 20px #ff8ca855;
+  box-shadow: 0 0 20px #ff435855;
 }
+
+/* FLOATING HEARTS */
 
 .heart {
   position: fixed;
   bottom: -30px;
-  color: #ff9bb5;
+  color: #ff526b;
   opacity: .5;
   animation: rise 7s linear forwards;
   pointer-events: none;
@@ -235,6 +252,8 @@ h1 {
     opacity: 0;
   }
 }
+
+/* TRANSITIONS */
 
 @keyframes appear {
   from {
@@ -252,7 +271,10 @@ h1 {
   to { opacity: 1; }
 }
 
+/* MOBILE */
+
 @media (max-width: 480px) {
+
   .message {
     font-size: 15px;
   }
@@ -262,39 +284,48 @@ h1 {
   }
 
   .photo-wrap {
-    width: 190px;
-    height: 280px;
+    max-width: 280px;
   }
 
   .time strong {
     font-size: 21px;
   }
+
 }
 </style>
 </head>
 
 <body>
 
-<!-- MUSIC -->
+<!-- BACKGROUND MUSIC -->
+
 <audio id="music" loop preload="auto">
   <source src="music.m4a" type="audio/mp4">
 </audio>
 
-<button class="music-control" id="musicBtn" onclick="toggleMusic()">
+<button
+  class="music-control"
+  id="musicBtn"
+  onclick="toggleMusic()"
+>
   ♫ MUSIC OFF
 </button>
 
 <div class="container">
 
-  <!-- INTRO -->
+  <!-- INTRO SCREEN -->
 
   <div id="intro">
 
-    <p class="small-text">A SPECIAL SURPRISE FOR YOU</p>
+    <p class="small-text">
+      A SPECIAL SURPRISE FOR YOU
+    </p>
 
     <div class="heart-icon">♡</div>
 
-    <h1 class="intro-title">Hey, Nonii...</h1>
+    <h1 class="intro-title">
+      Hey, Nonii...
+    </h1>
 
     <p class="intro-subtitle">
       A little surprise awaits you.
@@ -302,11 +333,16 @@ h1 {
       Someone made something special just for you.
     </p>
 
-    <button class="main-button" onclick="openLetter()">
+    <button
+      class="main-button"
+      onclick="openLetter()"
+    >
       UNLOCK YOUR SURPRISE ♡
     </button>
 
-    <p class="signature">WITH LOVE, EYAD</p>
+    <p class="signature">
+      WITH LOVE, EYAD
+    </p>
 
   </div>
 
@@ -314,18 +350,16 @@ h1 {
 
   <div id="letter">
 
-    <!-- NONII PHOTO -->
+    <!-- NONII PHOTO ONLY -->
 
     <div class="photo-wrap">
-      <img
-        src="158732.jpg"
-        alt="Nonii Birthday Photo"
-      >
-    </div>
 
-    <p class="photo-caption">
-      A little memory, just for you ♡
-    </p>
+      <img
+        src="./nonii.png"
+        alt="Nonii Birthday"
+      >
+
+    </div>
 
     <h1>My Dearest Nonii ♡</h1>
 
@@ -424,13 +458,15 @@ h1 {
 
     </p>
 
-    <!-- COUNTER -->
+    <!-- OUR LITTLE STORY -->
 
     <div class="counter">
 
       <h2>Our Little Story ♡</h2>
 
-      <p>Together since October 4, 2026</p>
+      <p>
+        Together since October 4, 2026
+      </p>
 
       <br>
 
@@ -457,6 +493,7 @@ h1 {
         </div>
 
       </div>
+
     </div>
 
     <p class="footer">
@@ -471,6 +508,8 @@ h1 {
 
 <script>
 
+/* MUSIC */
+
 const music = document.getElementById("music");
 const musicBtn = document.getElementById("musicBtn");
 
@@ -479,6 +518,7 @@ let musicPlaying = false;
 function openLetter() {
 
   document.getElementById("intro").style.display = "none";
+
   document.getElementById("letter").style.display = "block";
 
   window.scrollTo({
@@ -487,12 +527,17 @@ function openLetter() {
   });
 
   music.play().then(() => {
+
     musicPlaying = true;
     musicBtn.textContent = "♫ MUSIC ON";
+
   }).catch(() => {
+
     musicPlaying = false;
     musicBtn.textContent = "♫ TAP TO PLAY";
+
   });
+
 }
 
 function toggleMusic() {
@@ -500,59 +545,92 @@ function toggleMusic() {
   if (musicPlaying) {
 
     music.pause();
+
     musicPlaying = false;
+
     musicBtn.textContent = "♫ MUSIC OFF";
 
   } else {
 
     music.play().then(() => {
+
       musicPlaying = true;
       musicBtn.textContent = "♫ MUSIC ON";
+
     }).catch(() => {
+
       musicBtn.textContent = "♫ TRY AGAIN";
+
     });
 
   }
+
 }
 
-// COUNTER
+/* RELATIONSHIP COUNTER */
 
 function updateCounter() {
 
   const startDate = new Date("2026-10-04T00:00:00");
+
   const now = new Date();
 
   let difference = Math.max(0, now - startDate);
 
   const days = Math.floor(difference / 86400000);
-  const hours = Math.floor((difference % 86400000) / 3600000);
-  const minutes = Math.floor((difference % 3600000) / 60000);
-  const seconds = Math.floor((difference % 60000) / 1000);
+
+  const hours = Math.floor(
+    (difference % 86400000) / 3600000
+  );
+
+  const minutes = Math.floor(
+    (difference % 3600000) / 60000
+  );
+
+  const seconds = Math.floor(
+    (difference % 60000) / 1000
+  );
 
   document.getElementById("days").textContent = days;
+
   document.getElementById("hours").textContent = hours;
+
   document.getElementById("minutes").textContent = minutes;
+
   document.getElementById("seconds").textContent = seconds;
+
 }
 
 updateCounter();
+
 setInterval(updateCounter, 1000);
 
-// FLOATING HEARTS
+/* FLOATING HEARTS */
 
 function createHeart() {
 
   const heart = document.createElement("div");
 
   heart.className = "heart";
-  heart.textContent = Math.random() > .5 ? "♥" : "♡";
-  heart.style.left = Math.random() * 100 + "vw";
-  heart.style.fontSize = (12 + Math.random() * 20) + "px";
-  heart.style.animationDuration = (5 + Math.random() * 5) + "s";
+
+  heart.textContent =
+    Math.random() > .5 ? "♥" : "♡";
+
+  heart.style.left =
+    Math.random() * 100 + "vw";
+
+  heart.style.fontSize =
+    (12 + Math.random() * 20) + "px";
+
+  heart.style.animationDuration =
+    (5 + Math.random() * 5) + "s";
 
   document.body.appendChild(heart);
 
-  setTimeout(() => heart.remove(), 10000);
+  setTimeout(() => {
+    heart.remove();
+  }, 10000);
+
 }
 
 setInterval(createHeart, 600);
